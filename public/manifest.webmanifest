@@ -1,0 +1,37 @@
+{
+  "name": "Cross Air X Evolution 3D",
+  "short_name": "Cross Air X",
+  "description": "Crosshair-Studio mit 3D-Aim-Arena, Presets, PNG-Export und durchsichtigem Desktop-Overlay.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#05060c",
+  "theme_color": "#05060c",
+  "lang": "de",
+  "categories": [
+    "games",
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
